@@ -7,7 +7,7 @@ public:
         dfs(i,curr,total,target, candidates);
         return result;
     }
-    void dfs(int i, vector<int> curr, int total, int target, vector<int>&candidates){
+    void dfs(int i, vector<int>& curr, int total, int target, vector<int>&candidates){
         if(total==target) {
             result.push_back(curr);
             return;
