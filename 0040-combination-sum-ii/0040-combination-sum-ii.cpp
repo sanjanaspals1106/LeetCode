@@ -21,7 +21,5 @@ public:
             dfs(i+1,curr,total+candidates[i],target,candidates);
             curr.pop_back();
         }
-        
-        return;
     }
 };
