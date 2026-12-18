@@ -12,9 +12,10 @@ public:
         }
         while(!pq.empty()){
             char a = pq.top().second;
-            while(mp[a]!=0){
+            int c = pq.top().first;
+            while(c!=0){
                 sol+=a;
-                mp[a]--;
+                c--;
             }
             pq.pop();
         }
