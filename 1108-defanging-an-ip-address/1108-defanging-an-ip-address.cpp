@@ -6,9 +6,8 @@ public:
             if(address[i]=='.'){
                 sol+="[.]";
                 continue;
-            }else{
-            sol+=address[i];
             }
+            sol+=address[i];
         }
         return sol;
     }
