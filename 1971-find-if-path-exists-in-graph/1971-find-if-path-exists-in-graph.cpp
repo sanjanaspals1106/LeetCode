@@ -20,6 +20,7 @@ public:
                     return true;
                 }
                 q.push(neigh);
+                visited[neigh]=1;
                 }
             }
             visited[node]=1;
