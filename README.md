@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/sanjanaspals1106/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/sanjanaspals1106/LeetCode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/sanjanaspals1106/LeetCode/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/sanjanaspals1106/LeetCode/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/sanjanaspals1106/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/sanjanaspals1106/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/sanjanaspals1106/LeetCode/tree/master/0412-fizz-buzz) |
@@ -758,4 +759,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/sanjanaspals1106/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sanjanaspals1106/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
