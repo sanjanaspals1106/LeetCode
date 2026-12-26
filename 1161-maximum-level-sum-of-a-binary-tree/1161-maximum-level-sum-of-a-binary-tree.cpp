@@ -12,33 +12,38 @@
 class Solution {
 public:
     int maxLevelSum(TreeNode* root) {
-        vector<int> level;
         queue<TreeNode*> q;
         q.push(root);
+
+        int max_sum = INT_MIN;
+        int max_level = 1;
+        int level = 1;
+
         while(!q.empty()){
             int n = q.size();
-            int sum=0;
-            for(int i=0; i<n; i++){
+            int sum = 0;
+
+            for(int i = 0; i < n; i++){
                 TreeNode* curr = q.front();
                 q.pop();
-                sum+=curr->val;
-                if(curr->left!=NULL){
+
+                sum += curr->val;
+
+                if(curr->left != NULL)
                     q.push(curr->left);
-                }
-                if(curr->right!=NULL){
+
+                if(curr->right != NULL)
                     q.push(curr->right);
-                }
             }
-            level.push_back(sum);
-        }
-        int max_level=0; 
-        int max_sum=level[0];
-        for(int i=0; i<level.size(); i++){
-            if(level[i]>max_sum){
-                max_sum=level[i];
-                max_level=i;
+
+            if(sum > max_sum){
+                max_sum = sum;
+                max_level = level;
             }
+
+            level++;
         }
-        return max_level+1;
+
+        return max_level;
     }
 };
