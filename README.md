@@ -803,6 +803,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/sanjanaspals1106/LeetCode/tree/master/0997-find-the-town-judge) |
+| [1791-find-center-of-star-graph](https://github.com/sanjanaspals1106/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sanjanaspals1106/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Brainteaser
 |  |
