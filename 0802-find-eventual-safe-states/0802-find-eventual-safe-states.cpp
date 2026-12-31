@@ -2,41 +2,42 @@ class Solution {
 public:
     vector<int> eventualSafeNodes(vector<vector<int>>& graph) {
         int n = graph.size();
-        vector<int> safe;
+        vector<int> outdegree(n);
         vector<vector<int>> adj(n);
-        vector<int> indegree(n, 0);
 
         for(int i = 0; i < n; i++){
+            outdegree[i] = graph[i].size();
+
             for(int node : graph[i]){
                 adj[node].push_back(i);
-                indegree[i]++;
             }
         }
 
         queue<int> q;
 
         for(int i = 0; i < n; i++){
-            if(indegree[i] == 0){
+            if(outdegree[i] == 0)
                 q.push(i);
-            }
         }
+
+        vector<int> ans;
 
         while(!q.empty()){
             int node = q.front();
             q.pop();
 
-            safe.push_back(node);
+            ans.push_back(node);
 
-            for(int neighbour : adj[node]){
-                indegree[neighbour]--;
+            for(int prev : adj[node]){
+                outdegree[prev]--;
 
-                if(indegree[neighbour] == 0){
-                    q.push(neighbour);
-                }
+                if(outdegree[prev] == 0)
+                    q.push(prev);
             }
         }
 
-        sort(safe.begin(), safe.end());
-        return safe;
+        sort(ans.begin(), ans.end());
+        return ans;
     }
 };
+    
