@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sanjanaspals1106/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/sanjanaspals1106/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sanjanaspals1106/LeetCode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/sanjanaspals1106/LeetCode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/sanjanaspals1106/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sanjanaspals1106/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/sanjanaspals1106/LeetCode/tree/master/0217-contains-duplicate) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/sanjanaspals1106/LeetCode/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sanjanaspals1106/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/sanjanaspals1106/LeetCode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/sanjanaspals1106/LeetCode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/sanjanaspals1106/LeetCode/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/sanjanaspals1106/LeetCode/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/sanjanaspals1106/LeetCode/tree/master/0367-valid-perfect-square) |
@@ -541,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/sanjanaspals1106/LeetCode/tree/master/0204-count-primes) |
 | [0845-longest-mountain-in-array](https://github.com/sanjanaspals1106/LeetCode/tree/master/0845-longest-mountain-in-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sanjanaspals1106/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Interactive
@@ -843,4 +846,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/sanjanaspals1106/LeetCode/tree/master/0802-find-eventual-safe-states) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sanjanaspals1106/LeetCode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sanjanaspals1106/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sanjanaspals1106/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/sanjanaspals1106/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
